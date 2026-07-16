@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+
+}
+
+.wrapper{
+    width: 100vw;
+    height: 100vh;
+}
+
+.container1{
+    display: inline-block;
+    width: 50%;
+    margin: 47px 0 0 42px;
+   
+}
+
+.container2{
+    display: inline-block;
+    width: 30%;
+    margin-top: 10%;
+    padding: 45px;
+    height: 60%;
+  
+    
+   
+}
+
+img{
+    margin-top: 246px;
+}
+
+h1{
+    font-size: 62px;
+    font-weight: 700px;
+    line-height: 84px;
+    color: #161A49;  
+    margin-bottom: 30px;
+}
+
+p{
+    font-size: 18px;
+    font-weight:25px ;
+    line-height: 39px;
+    color: #4B505A;
+    margin-bottom: 60px;
+}
+
+.baixo{
+    color: #6FBF44;
+    font-weight: 500px;
+    font-size: 18px;
+    line-height: 1px;
+    cursor: pointer;
+  
+}
+
+header{
+    color: #17233D;
+    margin-top: 47px;
+}
+
+button{
+     background: #6FBF44;
+     width: 124px;
+     height: 51px;
+     color: #ffffff;
+     border: none;
+     border-radius: 10px;
+     cursor: pointer;
+     margin-top: 32px;
+
+}
+
+a{
+    font-size: 14px;
+    font-weight: 400px;
+    color: #17233D;
+    margin-right: 32px;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+
+button:active{
+    opacity: .5;
+}
+
+.baixo:hover{
+    opacity: .5;
+}
+
+.baixo:active{
+    opacity: .8;
+}
+
+@media screen and (max-width: 950px){
+.container1{
+        display: block;
+        position: static;
+    }
+
+    .container2{
+        width: 100%;
+        height: 50vh;
+        display: block;
+        margin-top: 5px;
+    }
+
+    img{
+        margin: 580px 12px 22px 29px;
+        width: 312px;
+        padding: auto;
+        display: block;
+        height: 288px;
+        position: fixed;
+        margin-left: 50px;
+   
+       
+    } 
+
+    header{
+        display: none;
+        
+
+    }
+
+    .baixo{
+        font-size: 18px;
+        text-align: center;
+        display: block;
+        font-weight: 100px;
+        line-height: 5px;
+        word-spacing: 10px;
+        margin-top: 40px;
+       
+    }
+
+    p{
+        font-size: 18px;
+        text-align: center;
+        line-height: 30px;
+    }
+    h1{
+        display: block;
+        text-align: center;
+    }
+
+  
+}
